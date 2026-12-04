@@ -23,7 +23,7 @@ jobs:
     - name: Cache Maven dependencies
       uses: actions/cache@6f8efc29b200d32929f49075959781ed54ec270c # v3
       with:
-        path: ~/.m2
+        path: ~/.m2/repository
         key: ${{ runner.os }}-m2-${{ hashFiles('**/pom.xml') }}
         restore-keys: ${{ runner.os }}-m2
         
